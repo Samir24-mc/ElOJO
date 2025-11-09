@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EL OJO 👁️</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- LEAFLET CSS para mapas -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+  <header>
+    <h1>EL OJO 👁️</h1>
+    <p>Panel de monitoreo de emergencias</p>
+  </header>
+
+  <!-- LOGIN -->
+  <section id="loginSection" class="login">
+    <h2>Acceso restringido</h2>
+    <input type="text" id="dni" placeholder="DNI" required>
+    <input type="text" id="nombre" placeholder="Nombre completo" required>
+    <input type="password" id="password" placeholder="Contraseña" required>
+    <button id="btnLogin">Ingresar</button>
+    <p id="loginError" class="error"></p>
+  </section>
+
+  <!-- PANEL DE EMERGENCIAS -->
+  <section id="panel" class="panel" style="display:none;">
+    <h2>Emergencias Recibidas</h2>
+    <div id="emergenciasList" class="emergencias-list">
+      <!-- Emergencias se cargarán aquí -->
+    </div>
+  </section>
+
+  <!-- LEAFLET JS para mapas -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
